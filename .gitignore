@@ -38,4 +38,4 @@ Thumbs.db
 htmlcov/
 
 # Logs / output
-*.log
+*.logbrowser_session/
